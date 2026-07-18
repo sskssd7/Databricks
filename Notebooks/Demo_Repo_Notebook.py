@@ -5,4 +5,4 @@
 # COMMAND ----------
 
 #Range
-spark.range(10)
+spark.range(10).show()
